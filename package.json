@@ -1,0 +1,13 @@
+{
+  "name": "trackmypocket",
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "cd backend && bun install && cd ../frontend && bun install",
+    "dev-backend": "cd backend && node --watch src/index.js",
+    "dev-frontend": "cd frontend && bun run dev",
+    "dev": "concurrently \"bun run dev-backend\" \"bun run dev-frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
